@@ -1,0 +1,17 @@
+*   Trying 127.0.0.1:8001...
+* Established connection to 127.0.0.1 (127.0.0.1 port 8001) from 127.0.0.1 port 64996 
+* using HTTP/1.x
+> POST /generate?prompt=Build+a+simple+Python+calculator HTTP/1.1
+> Host: 127.0.0.1:8001
+> User-Agent: curl/8.18.0
+> Accept: */*
+> Content-Type: application/json
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< date: Fri, 24 Apr 2026 18:03:02 GMT
+< server: uvicorn
+< content-length: 5596
+< content-type: application/json
+< 
+* Connection #0 to host 127.0.0.1:8001 left intact
