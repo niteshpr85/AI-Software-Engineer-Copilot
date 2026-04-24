@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Node.js
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+frontend/dist/
+dist-ssr/
+*.local
+
+# Logs
+*.log
+logs/
+
+# Test outputs
+test_*.json
+test_*.txt
+check_frontend.py
+curl_verbose.txt
+debug_output.json
+direct_test.json
+generate_error.txt
+generate_output.json
+ollama_check.json
+output_log.txt
+test_api.txt
+test_generate_result.json
+test_output.json
+test_output.txt
+test_result.json
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
