@@ -11,7 +11,22 @@
 
 ## 🚀 Live Demo
 
+<img width="1899" height="870" alt="Screenshot 2026-04-25 011354" src="https://github.com/user-attachments/assets/c88e1afa-8ef1-403e-919b-ca7f9b2b3dd0" />
+
+
+<img width="1781" height="853" alt="Screenshot 2026-04-25 011416" src="https://github.com/user-attachments/assets/340a17af-6646-4541-be67-76a53699bbe0" />
+
+
+
 Open your browser and navigate to:
+
+
+
+https://github.com/user-attachments/assets/43081e4e-97fc-490a-9853-48bf11ba866a
+
+
+
+
 
 - **Frontend**: [http://localhost:5173](http://localhost:5173)
 - **Backend API**: [http://127.0.0.1:8001](http://127.0.0.1:8001)
